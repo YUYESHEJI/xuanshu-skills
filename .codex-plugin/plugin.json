@@ -1,0 +1,29 @@
+{
+  "name": "xuanshu-skills",
+  "version": "0.1.0",
+  "description": "玄枢命理 Agent Skills：六爻、八字、紫微、奇门，统一源文件与全平台安装。",
+  "author": {
+    "name": "YUYESHEJI",
+    "url": "https://github.com/YUYESHEJI"
+  },
+  "homepage": "https://github.com/YUYESHEJI/xuanshu-skills",
+  "repository": "https://github.com/YUYESHEJI/xuanshu-skills",
+  "license": "MIT",
+  "keywords": ["xuanshu", "liuyao", "bazi", "ziwei", "qimen", "命理", "玄学"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "玄枢 Skills",
+    "shortDescription": "六爻、八字、紫微、奇门的命理技能包",
+    "longDescription": "按 Agent Skills 开放格式提供六爻、八字、紫微斗数与奇门遁甲四套技能，共用一个安装器与分发脚本。",
+    "developerName": "YUYESHEJI",
+    "category": "Lifestyle",
+    "capabilities": ["Reasoning"],
+    "websiteURL": "https://github.com/YUYESHEJI/xuanshu-skills",
+    "defaultPrompt": [
+      "请按六爻体系分析这个卦。",
+      "请排这个人的八字并看大运流年。",
+      "请排紫微盘并看命身宫格局。"
+    ],
+    "brandColor": "#1F3A5F"
+  }
+}

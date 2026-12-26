@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "xuanshu-skills",
+  "owner": {
+    "name": "YUYESHEJI",
+    "url": "https://github.com/YUYESHEJI"
+  },
+  "metadata": {
+    "description": "玄枢 Skills 发布源"
+  },
+  "plugins": [
+    {
+      "name": "xuanshu-skills",
+      "source": "./",
+      "description": "六爻、八字、紫微、奇门四套命理技能",
+      "version": "0.1.0",
+      "category": "education",
+      "tags": ["xuanshu", "liuyao", "bazi", "ziwei", "qimen"]
+    }
+  ]
+}
