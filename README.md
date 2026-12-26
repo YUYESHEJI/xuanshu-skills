@@ -117,7 +117,7 @@ https://github.com/YUYESHEJI/xuanshu-skills
 ├── .agents/plugins/marketplace.json   # OpenAI 市场适配
 ├── .claude-plugin/                    # Claude 市场适配（plugin.json / marketplace.json）
 ├── .codex-plugin/plugin.json          # OpenAI 插件适配
-├── .github/workflows/validate.yml     # CI：结构与分发校验
+├── ci/github-validate.yml            # GitHub Actions 校验模板（启用方式见 ci/README.md）
 ├── skills/
 │   ├── liuyao/
 │   ├── bazi/
@@ -143,6 +143,9 @@ python3 scripts/test-distribution.py
 校验覆盖：Skill frontmatter 与目录名一致、正文相对链接有效、四份插件清单互相一致、
 全部 Agent 安装目录落位、覆盖保护、`--dry-run`、WorkBuddy 元数据与引用转换、
 各类上传包结构。
+
+CI 配置以模板形式放在 `ci/github-validate.yml`，推送带 workflow 的文件需要 token 具备
+`workflow` 权限；启用方式见 [ci/README.md](ci/README.md)。
 
 ## 下一步
 
