@@ -4,24 +4,24 @@
 结构与 [liuyao-skills](https://github.com/songgoldenwind-crypto/liuyao-skills) 对齐：
 同一份 `skills/` 源文件供所有客户端读取，各平台元数据与引用语法由安装器和打包脚本生成。
 
-> **当前状态：结构骨架。** 目录、安装器、打包脚本、插件清单与校验链路已就绪并通过自测；
-> 四套技能的方法内容尚未填写，`SKILL.md` 中标注「待填」的部分需要后续补齐。
+> **当前状态：v0.2.0，四套技能已填入可用的方法内容。** 目录、安装器、打包脚本、
+> 插件清单与校验链路均已通过自测；`SKILL.md` 为操作流程，`references/` 为规则、表与口径。
 
 ## 包含内容
 
-| 目录 | 用途 |
+| 目录 | 内容 |
 | --- | --- |
-| `skills/liuyao/` | 六爻：起卦、排盘核盘与断卦 |
-| `skills/bazi/` | 八字：四柱排盘、格局与大运流年 |
-| `skills/ziwei/` | 紫微：排盘、星曜格局与流年四化 |
-| `skills/qimen/` | 奇门：起局、盘面要素与用神判断 |
+| `skills/liuyao/` | 六爻：起卦、装卦定世应、取用神、判旺衰动变、定应期 |
+| `skills/bazi/` | 八字：四柱排盘、日主旺衰、格局用神、大运流年 |
+| `skills/ziwei/` | 紫微：命身宫与五行局、十四主星、三方四正、生年四化与大限 |
+| `skills/qimen/` | 奇门：时家起局、三奇六仪九星八门八神、用神落宫、方位与时窗 |
 
 每个技能目录内约定：
 
 ```text
 skills/<skill>/
-├── SKILL.md              # 必需，YAML frontmatter + 方法正文
-└── references/           # 参考资料，供正文以 [标题](references/xxx.md) 引用
+├── SKILL.md              # 操作流程：何时用、要什么输入、怎么排、怎么断、怎么输出
+└── references/           # 规则表与口径：装卦纳甲、旺衰格局、星曜四化、起局布局、方法边界
 ```
 
 ## 兼容范围
@@ -144,13 +144,15 @@ python3 scripts/test-distribution.py
 全部 Agent 安装目录落位、覆盖保护、`--dry-run`、WorkBuddy 元数据与引用转换、
 各类上传包结构。
 
-## 下一步（填内容时）
+## 下一步
 
-1. 逐个补写 `skills/<skill>/SKILL.md` 的方法正文与输入输出约定；
-2. 在 `skills/<skill>/references/` 放边界、口径与案例资料，正文用相对链接引用；
+1. 用真实盘例回归：每套技能各取 3–5 个已知结果的案例，核对排盘与判断是否站得住；
+2. 按你的师门口径调整 `references/` 里的规则（如换日、真太阳时、起限流派、起局法），
+   默认口径已写在文件里，改动只需改对应段落；
 3. 新增技能时同步改三处：`scripts/install.py` 与 `scripts/package-skills.py` 的 `SKILLS`、
    `scripts/workbuddy_compat.py` 的 `WORKBUDDY_METADATA`、`scripts/validate-skills.mjs` 的技能清单断言；
-4. 版本号在 `.codex-plugin/plugin.json` 与 `.claude-plugin/` 两份清单里同步升级。
+4. 版本号在 `.codex-plugin/plugin.json`、`.claude-plugin/plugin.json`、
+   `.claude-plugin/marketplace.json` 三处同步升级。
 
 ## 使用许可
 

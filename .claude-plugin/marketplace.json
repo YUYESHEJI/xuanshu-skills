@@ -13,7 +13,7 @@
       "name": "xuanshu-skills",
       "source": "./",
       "description": "六爻、八字、紫微、奇门四套命理技能",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "education",
       "tags": ["xuanshu", "liuyao", "bazi", "ziwei", "qimen"]
     }
